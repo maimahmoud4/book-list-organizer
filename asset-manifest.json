@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/book-list-organizer/static/css/main.5df2123f.css",
+    "main.js": "/book-list-organizer/static/js/main.439c9e81.js",
+    "static/js/453.42c7280f.chunk.js": "/book-list-organizer/static/js/453.42c7280f.chunk.js",
+    "index.html": "/book-list-organizer/index.html",
+    "main.5df2123f.css.map": "/book-list-organizer/static/css/main.5df2123f.css.map",
+    "main.439c9e81.js.map": "/book-list-organizer/static/js/main.439c9e81.js.map",
+    "453.42c7280f.chunk.js.map": "/book-list-organizer/static/js/453.42c7280f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5df2123f.css",
+    "static/js/main.439c9e81.js"
+  ]
+}
