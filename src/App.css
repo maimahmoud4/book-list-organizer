@@ -1,38 +1,124 @@
-.App {
+.container {
+  max-width: 600px;
+  margin: 0 auto;
   text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.input-group input {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 200px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.add-btn {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.add-btn:hover {
+  background-color: #218838;
+}
+
+hr {
+  margin: 20px 0;
+  border: 0;
+  border-top: 1px solid #eee;
+}
+
+.filters button {
+  margin: 0 5px;
+  padding: 8px 20px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.filters button.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.book-list {
   display: flex;
   flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.book-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  background-color: #fff;
+  text-align: right; /* لمحاذاة النص العربي لليمين */
+  direction: rtl;    /* لضبط اتجاه النص العربي */
+}
+
+.book-card h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.book-card p {
+  margin: 0 0 15px 0;
+  color: #666;
+}
+
+.book-card.read-mode {
+  background-color: #f9fff9;
+  border-color: #a7e0a9;
+}
+
+/* تنسيق قسم الأزرار */
+.actions {
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.read-btn {
+  background-color: #007bff;
   color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
+.read-btn:hover {
+  background-color: #0069d9;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* تنسيق زر الحذف الجديد */
+.delete-btn {
+  background-color: #dc3545; /* لون أحمر */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+.badge-read {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 14px;
 }
